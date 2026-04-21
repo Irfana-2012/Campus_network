@@ -1,5 +1,4 @@
-CAMPUS NETWORK DESIGN
-NETWORK CONFIGURATION AND MONITORING
+CAMPUS NETWORK DESIGN, NETWORK CONFIGURATION AND MONITORING
 
 •	Designed a campus LAN network supporting 7+ VLAN segmentation to improve security and broadcast management
 
